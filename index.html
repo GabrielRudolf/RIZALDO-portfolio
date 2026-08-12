@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gabriel Rudolf G. Rizaldo | Digital Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="hero">
+    <div class="hero-content">
+        <div class="hero-text">
+            <p class="eyebrow">DIGITAL PORTFOLIO</p>
+            <h1>Gabriel Rudolf G. Rizaldo</h1>
+            <h3>Bachelor of Science in Information Technology</h3>
+            <p>FAITH Colleges • Tanauan, Batangas</p>
+            <p>rizaldogabrielrudolf@gmail.com</p>
+
+            <div class="hero-buttons">
+                <button id="themeButton">Dark Mode</button>
+                <button id="welcomeButton">Welcome Message</button>
+            </div>
+        </div>
+
+        <img src="profile.png" alt="Gabriel Rudolf G. Rizaldo" class="profile-pic">
+    </div>
+</header>
+
+<div class="status-bar">
+    <div>
+        <span>Today's Date</span>
+        <strong id="currentDate"></strong>
+    </div>
+
+    <div>
+        <span>Digital Clock</span>
+        <strong id="digitalClock"></strong>
+    </div>
+</div>
+
+<nav class="navbar">
+    <div class="nav-container">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#languages">Languages</a>
+        <a href="#websites">Websites</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<main>
+
+<section id="about" class="section">
+    <div class="section-heading">
+        <span>01</span>
+        <h2>About Me</h2>
+    </div>
+
+    <div class="about-layout">
+        <div>
+            <p>
+                Hello! I am <strong>Gabriel Rudolf G. Rizaldo</strong>, a Bachelor of Science
+                in Information Technology student at FAITH Colleges. I enjoy learning new
+                technologies, improving my programming skills, and creating web projects.
+                My goal is to become a skilled IT professional and continue improving my
+                knowledge in web development and software development.
+            </p>
+
+            <button id="aboutButton" class="main-button">
+                Hide About Me
+            </button>
+        </div>
+
+        <div class="quote-box">
+            <span>DAILY MOTIVATION</span>
+            <p id="quote"></p>
+        </div>
+    </div>
+</section>
+
+<section id="education" class="section">
+    <div class="section-heading">
+        <span>02</span>
+        <h2>Educational Background</h2>
+    </div>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+            <div class="timeline-year">2018</div>
+            <div class="timeline-content">
+                <h3>Elementary</h3>
+                <p>DMLPMS, Talisay, Batangas</p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-year">2022</div>
+            <div class="timeline-content">
+                <h3>Junior High School</h3>
+                <p>San Guillermo Academy</p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-year">2024</div>
+            <div class="timeline-content">
+                <h3>Senior High School</h3>
+                <p>Fidelis Senior High</p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-year">Present</div>
+            <div class="timeline-content">
+                <h3>College</h3>
+                <p>FAITH Colleges</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section id="projects" class="section">
+    <div class="section-heading">
+        <span>03</span>
+        <h2>Projects & Activities</h2>
+    </div>
+
+    <p class="section-description">
+        Some of my academic projects, activities, and experiences as an
+        Information Technology student.
+    </p>
+
+    <div class="project-grid">
+
+        <article class="project-card">
+            <div class="project-number">01</div>
+            <div class="project-content">
+                <p class="project-type">WEB DEVELOPMENT</p>
+                <h3>Digital Portfolio</h3>
+                <p>
+                    A personal portfolio website created using HTML, CSS,
+                    and JavaScript to showcase my background, skills,
+                    projects, and activities.
+                </p>
+                <span class="project-tag">HTML</span>
+                <span class="project-tag">CSS</span>
+                <span class="project-tag">JavaScript</span>
+            </div>
+        </article>
+
+        <article class="project-card">
+            <div class="project-number">02</div>
+            <div class="project-content">
+                <p class="project-type">SYSTEM DEVELOPMENT</p>
+                <h3>Community Issue Tracker System</h3>
+                <p>
+                    A system designed to help communities report, monitor,
+                    and manage local concerns and issues.
+                </p>
+                <span class="project-tag">Web System</span>
+                <span class="project-tag">Database</span>
+            </div>
+        </article>
+
+        <article class="project-card">
+            <div class="project-number">03</div>
+            <div class="project-content">
+                <p class="project-type">WEB PROJECT</p>
+                <h3>Valentine's Day Website</h3>
+                <p>
+                    A creative website project developed to practice
+                    webpage structure, styling, and interactive design.
+                </p>
+                <span class="project-tag">HTML</span>
+                <span class="project-tag">CSS</span>
+            </div>
+        </article>
+
+        <article class="project-card">
+            <div class="project-number">04</div>
+            <div class="project-content">
+                <p class="project-type">ACTIVITY</p>
+                <h3>Cursed Volume</h3>
+                <p>
+                    A creative academic activity that allowed me to
+                    experiment with digital content and presentation.
+                </p>
+                <span class="project-tag">Creative Project</span>
+            </div>
+        </article>
+
+        <article class="project-card">
+            <div class="project-number">05</div>
+            <div class="project-content">
+                <p class="project-type">DATABASE SYSTEM</p>
+                <h3>Employee Management System</h3>
+                <p>
+                    A project focused on managing employee information
+                    and practicing basic database system concepts.
+                </p>
+                <span class="project-tag">Database</span>
+                <span class="project-tag">System</span>
+            </div>
+        </article>
+
+        <article class="project-card">
+            <div class="project-number">06</div>
+            <div class="project-content">
+                <p class="project-type">ACADEMIC ACTIVITY</p>
+                <h3>Information Technology Activities</h3>
+                <p>
+                    Various programming, networking, web development,
+                    and system development activities completed as an
+                    IT student.
+                </p>
+                <span class="project-tag">IT</span>
+                <span class="project-tag">Programming</span>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<section id="skills" class="section">
+    <div class="section-heading">
+        <span>04</span>
+        <h2>Skills</h2>
+    </div>
+
+    <div class="skills-grid">
+
+        <div class="skill-card">
+            <span>01</span>
+            <h3>HTML</h3>
+            <p>Web Structure</p>
+        </div>
+
+        <div class="skill-card">
+            <span>02</span>
+            <h3>Microsoft Word</h3>
+            <p>Document Creation</p>
+        </div>
+
+        <div class="skill-card">
+            <span>03</span>
+            <h3>Communication</h3>
+            <p>Effective Communication</p>
+        </div>
+
+        <div class="skill-card">
+            <span>04</span>
+            <h3>Teamwork</h3>
+            <p>Collaboration</p>
+        </div>
+
+        <div class="skill-card">
+            <span>05</span>
+            <h3>Customer Service</h3>
+            <p>Customer Relations</p>
+        </div>
+
+        <div class="skill-card">
+            <span>06</span>
+            <h3>Time Management</h3>
+            <p>Task Organization</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="languages" class="section split-section">
+
+    <div>
+        <div class="section-heading">
+            <span>05</span>
+            <h2>Programming Languages to Learn</h2>
+        </div>
+
+        <ol class="language-list">
+            <li>TypeScript</li>
+            <li>Python</li>
+            <li>JavaScript</li>
+            <li>PHP</li>
+            <li>Laravel</li>
+        </ol>
+    </div>
+
+    <div id="websites">
+        <div class="section-heading">
+            <span>06</span>
+            <h2>Favorite Websites</h2>
+        </div>
+
+        <ul class="website-list">
+            <li>
+                <a href="https://www.google.com" target="_blank">Google</a>
+            </li>
+
+            <li>
+                <a href="https://www.youtube.com" target="_blank">YouTube</a>
+            </li>
+
+            <li>
+                <a href="https://github.com/GabrielRudolf" target="_blank">GitHub</a>
+            </li>
+        </ul>
+    </div>
+
+</section>
+
+<section id="contact" class="section">
+    <div class="section-heading">
+        <span>07</span>
+        <h2>Contact Me</h2>
+    </div>
+
+    <div class="contact-layout">
+
+        <div class="contact-info">
+            <p>
+                If you would like to get in touch, feel free to send a
+                message using the form.
+            </p>
+
+            <div class="contact-detail">
+                <span>Email</span>
+                <strong>rizaldogabrielrudolf@gmail.com</strong>
+            </div>
+
+            <div class="contact-detail">
+                <span>School</span>
+                <strong>FAITH Colleges</strong>
+            </div>
+        </div>
+
+        <form id="contactForm">
+
+            <label for="fullname">Full Name</label>
+            <input
+                type="text"
+                id="fullname"
+                placeholder="Enter your full name"
+            >
+
+            <label for="email">Email</label>
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter your email"
+            >
+
+            <label for="message">Message</label>
+            <textarea
+                id="message"
+                rows="6"
+                placeholder="Write your message"
+            ></textarea>
+
+            <button type="submit" class="main-button">
+                Send Message
+            </button>
+
+        </form>
+
+    </div>
+</section>
+
+<section class="section media-section">
+    <div class="section-heading">
+        <span>08</span>
+        <h2>Favorite Programming Video</h2>
+    </div>
+
+    <div class="media-container">
+        <iframe
+            src="https://www.youtube.com/embed/UB1O30fR-EE"
+            title="Favorite Programming Video"
+            allowfullscreen>
+        </iframe>
+    </div>
+</section>
+
+<section class="section media-section">
+    <div class="section-heading">
+        <span>09</span>
+        <h2>My School Location</h2>
+    </div>
+
+    <div class="map-container">
+        <iframe
+            src="https://www.google.com/maps?q=FAITH+Colleges+Tanauan+Batangas&output=embed"
+            title="FAITH Colleges Location">
+        </iframe>
+    </div>
+</section>
+
+<section class="section javascript-section">
+    <div class="section-heading">
+        <span>10</span>
+        <h2>JavaScript Activity</h2>
+    </div>
+
+    <div class="javascript-grid">
+
+        <div class="js-box">
+            <span>CLICK COUNTER</span>
+            <h3 id="counter">0</h3>
+            <button id="counterButton" class="main-button">
+                Click Me
+            </button>
+        </div>
+
+        <div class="js-box">
+            <span>INTERACTIVE MESSAGE</span>
+            <h3 id="messageOutput">
+                Welcome to my portfolio!
+            </h3>
+        </div>
+
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <h3>Gabriel Rudolf G. Rizaldo</h3>
+    <p>BS Information Technology</p>
+    <p>FAITH Colleges</p>
+    <p>&copy; 2026 Gabriel Rudolf G. Rizaldo</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
